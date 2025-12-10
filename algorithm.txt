@@ -1,0 +1,20 @@
+task 1
+create the container of the sentence
+create the container to hold length of the sentence
+read the sententence character by character and add 1 to the sentence containner
+print the result
+
+
+task 2
+create the container of the sentence
+create the container to hold word count
+read the sentence chracter by charcter when you see a single space add 
+1 to word count
+print the result
+
+task 3
+create the container of the sentence
+create the container to hold the word count
+read the sentence character by character
+ on seeing any vowel character add 1 to the vowel count
+print the result
